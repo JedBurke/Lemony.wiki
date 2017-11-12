@@ -1,4 +1,6 @@
-# First Rename
+Welcome to what is intended to be a quick and easy diving point in using Lemony.
+
+First, the code.
 
 ```
 > rename.py "path/to/files" --match "_+" --replace " "
