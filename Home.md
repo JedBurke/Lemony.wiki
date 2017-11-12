@@ -1,5 +1,6 @@
-Welcome to the Rename-py wiki!
+Welcome to the Lemony wiki!
 
 ### Table of Contents
 #### Getting Started
-* [Profiles](https://github.com/JedBurke/Rename-py/wiki/Profiles)
+* [First Rename](https://github.com/JedBurke/Lemony/wiki/First-Rename)
+* [Profiles](https://github.com/JedBurke/Lemony/wiki/Profiles)
